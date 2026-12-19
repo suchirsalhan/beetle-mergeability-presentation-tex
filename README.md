@@ -1,3 +1,5 @@
+> **Archived 19 Dec 2026; history preserved at github.com/suchirsalhan/neural-artefacts-niche/tree/legacy-import-2026-12-19/legacy/beetle-mergeability-presentation-tex**
+
 # beetle-mergeability-presentation-tex
 
 Every figure and table from the `jrf_beetle` representational-analysis suite and the
